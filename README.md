@@ -1,4 +1,4 @@
-# 🔗 Linktree Clone - Cambará Madeiras
+# 🔗 Linktree Clone - Cambará Madeireira e Materiais de Construção
 
 Uma página personalizada no estilo **Linktree** desenvolvida para centralizar os principais links de contato e redes sociais da empresa, incluindo uma janela modal interativa para envio de currículos.
 
